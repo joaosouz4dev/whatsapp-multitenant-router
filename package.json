@@ -1,0 +1,22 @@
+{
+  "name": "whatsapp-multitenant-router",
+  "version": "1.0.0",
+  "description": "Roteador multi-tenant para webhooks da WhatsApp Cloud API: roteia por phone_number_id, isola dados e aplica quota por tenant.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "multi-tenant",
+    "saas",
+    "webhook",
+    "router"
+  ],
+  "author": "João Victor Souza",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
